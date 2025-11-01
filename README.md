@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Andy G. Lazarte 3rd year BSIT Student
 - 👀 I’m interested in backend development
-- 🌱 stack: react.js, typescript, laravel, c++, php, mysql
+- 🌱 stack: react.js, javascript, typescript, laravel, c++, php, mysql
 - 💞️ I’m looking to collaborate on any projects in c++
 - 📫 How to reach me? dm me on my fb account https://www.facebook.com/profile.php?id=100031935578704
 - Portfolio -[ https://main--whimsical-cassata-73e697.netlify.app/](https://myportfolio-andy.netlify.app/)
