@@ -3,7 +3,7 @@
 - 🌱 stack: react.js, javascript, typescript, laravel, c++, php, mysql
 - 💞️ I’m looking to collaborate on any projects in c++
 - 📫 How to reach me? dm me on my fb account https://www.facebook.com/profile.php?id=100031935578704
-- Portfolio -[ https://main--whimsical-cassata-73e697.netlify.app/](https://myportfolio-andy.netlify.app/)
+- [Explore my playable portfolio](https://andev-night-shift-arcade.vercel.app/) featuring my defended capstone projects, JeepQTrack and Solar IoT.
 
 <!---
 andytechh/andytechh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
