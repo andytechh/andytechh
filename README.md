@@ -1,5 +1,5 @@
-- 👋 Hi, I’m Andy G. Lazarte 3rd year BSIT Student
-- 👀 I’m interested in backend development
+- 👋 Hi, I’m Andy G. Lazarte 4th year BSIT Student
+- 👀 I’m interested in full-stack development
 - 🌱 stack: react.js, javascript, typescript, laravel, c++, php, mysql
 - 💞️ I’m looking to collaborate on any projects in c++
 - 📫 How to reach me? dm me on my fb account https://www.facebook.com/profile.php?id=100031935578704
